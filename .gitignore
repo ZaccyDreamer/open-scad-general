@@ -3,6 +3,5 @@
 *.tmp
 *~
 
-# Generated meshes and exports
-*.stl
+# Common generated mesh exports (the existing steps export is included)
 *.3mf
