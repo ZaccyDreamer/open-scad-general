@@ -1,0 +1,8 @@
+# OpenSCAD editor and temporary files
+*.scad.lck
+*.tmp
+*~
+
+# Generated meshes and exports
+*.stl
+*.3mf
